@@ -653,7 +653,7 @@ body.black .image-credit{color:#aaa}
 
 <!-- STORY CHOICE -->
 <section id="storyScreen" class="screen hidden">
-  <div class="topline"><span>あなたの物語</span><span>02</span></div>
+  <div class="topline"><span>あなたの物語</span><span>03</span></div>
   <div class="wrap">
     <div class="step"><span>STORY 01</span>　いつもの夜</div>
     <h2 class="choice-title">退勤後、友人から<br>連絡が来た。</h2>
@@ -674,7 +674,7 @@ body.black .image-credit{color:#aaa}
 
 <!-- DAILY CHOICES -->
 <section id="dailyChoiceScreen" class="screen hidden">
-  <div class="topline"><span>日常の選択</span><span id="dailyTopCount">03</span></div>
+  <div class="topline"><span>日常の選択</span><span id="dailyTopCount">04</span></div>
   <div class="wrap">
     <div class="step"><span id="dailyStepLabel">STORY 02</span>　日常の分かれ道</div>
     <p id="dailyProgress" class="daily-progress">DAILY CHOICE 1 / 4</p>
@@ -693,7 +693,7 @@ body.black .image-credit{color:#aaa}
 <section id="eventScreen" class="screen hidden">
     <div class="topline">
         <span>突然の出来事</span>
-        <span>03</span>
+        <span>08</span>
     </div>
 
     <div class="wrap">
@@ -716,7 +716,7 @@ body.black .image-credit{color:#aaa}
 
 <!-- SURPRISE EVENT -->
 <section id="surpriseScreen" class="screen hidden">
-  <div class="topline"><span>予想外の出費</span><span>03</span></div>
+  <div class="topline"><span>予想外の出費</span><span>09</span></div>
   <div class="wrap">
     <div class="step"><span>INTERRUPTION</span>　入院後の現実</div>
     <h2 id="surpriseTitle" class="choice-title">予定になかった<br>出費が発生。</h2>
@@ -739,7 +739,7 @@ body.black .image-credit{color:#aaa}
 <section id="moneyScreen" class="screen hidden">
     <div class="topline">
         <span>お金の変化</span>
-        <span>04</span>
+        <span>10</span>
     </div>
 
     <div class="wrap">
@@ -769,7 +769,7 @@ body.black .image-credit{color:#aaa}
 <section id="choiceScreen" class="screen hidden">
     <div class="topline">
         <span>あなたの選択</span>
-        <span>05</span>
+        <span>11</span>
     </div>
 
     <div class="wrap">
@@ -805,7 +805,7 @@ body.black .image-credit{color:#aaa}
 <section id="resultScreen" class="screen hidden">
     <div class="topline">
         <span>体験の結果</span>
-        <span>06</span>
+        <span>12</span>
     </div>
 
     <div class="wrap">
@@ -833,7 +833,7 @@ body.black .image-credit{color:#aaa}
 <section id="endingScreen" class="screen hidden">
     <div class="topline">
         <span>最後に</span>
-        <span>06</span>
+        <span>13</span>
     </div>
 
     <div class="wrap">
@@ -1051,7 +1051,7 @@ function renderDailyChoice(){
     document.getElementById("dailyStepLabel").innerText =
         "STORY 0" + (dailyChoiceIndex + 2);
     document.getElementById("dailyTopCount").innerText =
-        String(dailyChoiceIndex + 3).padStart(2,"0");
+        String(dailyChoiceIndex + 4).padStart(2,"0");
     const options = document.getElementById("dailyOptions");
     options.innerHTML = "";
     scene.options.forEach(function(option,index){
